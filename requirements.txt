@@ -1,0 +1,8 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+SQLAlchemy==1.4.49
+python-multipart==0.0.6
+Pillow==9.5.0
+opencv-python==4.7.0.72
+numpy==1.25.2
+aiofiles==23.1.0
